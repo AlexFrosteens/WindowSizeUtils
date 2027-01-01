@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "windowsizeutils",
+  "version": "${version}",
+  "name": "Window Size Utils",
+  "description": "Lock the Minecraft window aspect ratio and specify exact window dimensions via Mod Menu.",
+  "authors": [
+    "WindowSizeUtils"
+  ],
+  "license": "GPL-3.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.windowsizeutils.WindowSizeUtilsClient"
+    ],
+    "modmenu": [
+      "com.windowsizeutils.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "windowsizeutils.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "modmenu": ">=18.0.0"
+  }
+}
